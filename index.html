@@ -17,9 +17,20 @@ th{color:var(--maroon);text-transform:uppercase;font-size:.72rem;letter-spacing:
 .spot{border-left:6px solid var(--gold)} .num{display:inline-block;background:var(--maroon);color:var(--gold);font-weight:900;border-radius:8px;padding:.15rem .5rem}
 footer{text-align:center;color:#776;font-size:.85rem;padding:1.5rem 1rem}
 @media(max-width:640px){th:nth-child(4),td:nth-child(4){display:none}}
+body{padding-bottom:3.2rem}
+.ticker{overflow:hidden;white-space:nowrap;background:var(--maroon);color:#fff;border-bottom:3px solid var(--gold)}
+.ticker .label{display:inline-block;background:var(--gold);color:var(--maroon);font-weight:900;letter-spacing:.08em;text-transform:uppercase;font-size:.75rem;padding:.55rem .8rem;vertical-align:top;position:relative;z-index:2}
+.ticker-track{display:inline-block;padding:.55rem 0;animation:tick 60s linear infinite;will-change:transform}
+.ticker:hover .ticker-track,.ticker:focus-within .ticker-track{animation-play-state:paused}
+.ticker-track span{margin:0 1.4rem}.ticker-track b{color:var(--gold)}
+.bottom-ticker{position:fixed;left:0;right:0;bottom:0;z-index:50;border-bottom:none;border-top:3px solid var(--gold);box-shadow:0 -2px 12px rgba(0,0,0,.25)}
+.bottom-ticker .ticker-track{animation-duration:75s}
+@keyframes tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.ticker-track{animation:none}}
 </style></head><body>
 <header><div class="kicker">Arlington Admirals</div><h1>Girls Varsity Basketball</h1>
 <div class="record">5–1</div><div>2026–27 season · results locked through Dec 19, 2026</div></header>
+<div class="ticker" aria-label="Admirals Wire past results"><span class="label">Admirals Wire</span><div class="ticker-track" id="wireTrack"></div></div>
 <main>
 <section class="card"><h2>Next game</h2>
 <p><strong>Tue Dec 29, 2026 at Mahopac</strong> — Mahopac Tournament, tip-off TBD.<br>
@@ -58,6 +69,33 @@ footer{text-align:center;color:#776;font-size:.85rem;padding:1.5rem 1rem}
 </main>
 <footer>Unofficial fan page — not affiliated with Arlington High School. Verify dates and tip-off times before heading out. Last updated Dec 21, 2026.
 <div id="visits" style="margin-top:.5rem;font-weight:700;color:var(--maroon)">👀 … visits</div></footer>
+<div class="ticker bottom-ticker" aria-label="Newspaper and player mentions"><span class="label">📰 In the papers</span><div class="ticker-track" id="newsTrack"></div></div>
+<script>
+(function(){
+  var wire=[
+    'Dec 19: Our Lady of Lourdes 53, Arlington 38',
+    'Dec 15: <b>Arlington 52</b>, John Jay-Cross River 41',
+    'Dec 14: <b>Arlington 56</b>, Roy C. Ketcham 41',
+    'Dec 9: <b>Arlington 68</b>, Putnam Valley 39',
+    'Dec 7: <b>Arlington 50</b>, Suffern 28',
+    'Dec 1: <b>Arlington 59</b>, Hendrick Hudson 29',
+    'Record: <b>5–1</b> · Next: Tue Dec 29 at Mahopac, Mahopac Tournament, tip-off TBD'
+  ];
+  var news=[
+    '📰 lohud Dec 19: <b>Jamie Gemmel #15</b> scored 13 points vs. Our Lady of Lourdes',
+    '📰 Poughkeepsie Journal: <b>Amira Richards</b> 20 points, 14 rebounds Dec 15 vs. John Jay-Cross River',
+    '📰 lohud Dec 7: <b>Amira Richards</b> 16 points vs. Suffern',
+    '📰 lohud Dec 1: <b>Amira Richards</b> 13 points vs. Hendrick Hudson',
+    '📰 Next up: Tue Dec 29 at Mahopac — Mahopac Tournament, tip-off TBD'
+  ];
+  function fill(id,items){
+    var el=document.getElementById(id); if(!el) return;
+    var html=items.map(function(t){return '<span>'+t+'</span>';}).join('<span aria-hidden="true">⚓</span>');
+    el.innerHTML=html+'<span aria-hidden="true">⚓</span>'+html+'<span aria-hidden="true">⚓</span>';
+  }
+  fill('wireTrack',wire); fill('newsTrack',news);
+})();
+</script>
 <script>
 (function(){
   var el=document.getElementById('visits');
