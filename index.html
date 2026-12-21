@@ -56,5 +56,25 @@ footer{text-align:center;color:#776;font-size:.85rem;padding:1.5rem 1rem}
 <tr><td>Fri Feb 12, 2027</td><td>vs. Brewster</td><td>TBD</td><td>Time not yet confirmed</td></tr>
 </table></section>
 </main>
-<footer>Unofficial fan page — not affiliated with Arlington High School. Verify dates and tip-off times before heading out. Last updated Dec 21, 2026.</footer>
+<footer>Unofficial fan page — not affiliated with Arlington High School. Verify dates and tip-off times before heading out. Last updated Dec 21, 2026.
+<div id="visits" style="margin-top:.5rem;font-weight:700;color:var(--maroon)">👀 … visits</div></footer>
+<script>
+(function(){
+  var el=document.getElementById('visits');
+  var KEY='arlington-visits-fallback';
+  function show(n){ if(el&&n!=null) el.textContent='👀 '+Number(n).toLocaleString()+' visits'; }
+  var counted=false;
+  try{ counted=sessionStorage.getItem('arlington-counted')==='1'; }catch(e){}
+  var url='https://abacus.jasoncameron.dev/'+(counted?'get':'hit')+'/pescejim-arlington-basketball/visits';
+  fetch(url).then(function(r){return r.json();}).then(function(d){
+    if(d&&typeof d.value==='number'){
+      show(d.value);
+      try{ sessionStorage.setItem('arlington-counted','1'); localStorage.setItem(KEY,String(d.value)); }catch(e){}
+    } else { throw new Error('bad counter response'); }
+  }).catch(function(){
+    try{ var n=parseInt(localStorage.getItem(KEY)||'0',10)+ (counted?0:1); localStorage.setItem(KEY,String(n)); sessionStorage.setItem('arlington-counted','1'); show(n); }
+    catch(e){ if(el) el.textContent=''; }
+  });
+})();
+</script>
 </body></html>
