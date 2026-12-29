@@ -33,8 +33,8 @@ body{padding-bottom:3.2rem}
 <div class="ticker" aria-label="Admirals Wire past results"><span class="label">Admirals Wire</span><div class="ticker-track" id="wireTrack"></div></div>
 <main>
 <section class="card"><h2>Next game</h2>
-<p><strong>Tue Dec 29, 2026 at Mahopac</strong> — Mahopac Tournament, tip-off TBD.<br>
-<span class="muted">Then Wed Dec 30, 2026 at Mahopac, Mahopac Tournament, tip-off TBD.</span></p></section>
+<p><strong>Tue Dec 29, 2026 vs. Rye, 11:00 AM</strong> — Mahopac Holiday Tournament at Mahopac High School.<br>
+<span class="muted">Wed Dec 30: consolation 11:00 AM or championship 3:00 PM, opponent by Dec 29 results.</span></p></section>
 
 <section class="card spot"><h2>Spotlight</h2>
 <p><span class="num">#15</span> <strong>Jamie Gemmel</strong></p>
@@ -54,8 +54,8 @@ body{padding-bottom:3.2rem}
 
 <section class="card"><h2>Upcoming schedule</h2><table>
 <tr><th>Date</th><th>Opponent</th><th>Time</th><th>Note</th></tr>
-<tr><td>Tue Dec 29, 2026</td><td>at Mahopac</td><td>TBD</td><td>Mahopac Tournament</td></tr>
-<tr><td>Wed Dec 30, 2026</td><td>at Mahopac</td><td>TBD</td><td>Mahopac Tournament</td></tr>
+<tr><td>Tue Dec 29, 2026</td><td>vs. Rye</td><td>11:00 AM</td><td>Mahopac Holiday Tournament, Mahopac HS</td></tr>
+<tr><td>Wed Dec 30, 2026</td><td>TBD</td><td>11:00 AM / 3:00 PM</td><td>Mahopac Holiday Tournament consolation / championship</td></tr>
 <tr><td>Wed Jan 6, 2027</td><td>at John Jay (East Fishkill)</td><td>6:30 PM</td><td>League game</td></tr>
 <tr><td>Fri Jan 8, 2027</td><td>at North Rockland</td><td>4:30 PM</td><td></td></tr>
 <tr><td>Sat Jan 16, 2027</td><td>vs. John Jay (East Fishkill)</td><td>11:45 AM</td><td>Unverified — tournament weekend, opponent pairing unconfirmed</td></tr>
@@ -66,8 +66,16 @@ body{padding-bottom:3.2rem}
 <tr><td>Wed Feb 10, 2027</td><td>at Scarsdale</td><td>4:30 PM</td><td></td></tr>
 <tr><td>Fri Feb 12, 2027</td><td>vs. Brewster</td><td>TBD</td><td>Time not yet confirmed</td></tr>
 </table></section>
+<section class="card"><h2>Roster</h2><table>
+<tr><th>#</th><th>Player</th><th>Class</th><th>Note</th></tr>
+<tr><td>11</td><td>Amira Richards</td><td>Jr.</td><td></td></tr>
+<tr><td>12</td><td>Jayde Triunfo</td><td>Sr.</td><td></td></tr>
+<tr><td>13</td><td>Sophia Rescigno</td><td>Sr.</td><td></td></tr>
+<tr><td>15</td><td><strong>Jamie Gemmel</strong></td><td>Sr.</td><td>Spotlight</td></tr>
+<tr><td>—</td><td>Chase Harris</td><td>Sr.</td><td>Number not published</td></tr>
+</table><p class="muted">Roster incomplete — no full roster published yet.</p></section>
 </main>
-<footer>Unofficial fan page — not affiliated with Arlington High School. Verify dates and tip-off times before heading out. Last updated Dec 21, 2026.
+<footer>Unofficial fan page — not affiliated with Arlington High School. Verify dates and tip-off times before heading out. Last updated Dec 29, 2026.
 <div id="visits" style="margin-top:.5rem;font-weight:700;color:var(--maroon)">👀 … visits</div></footer>
 <div class="ticker bottom-ticker" aria-label="Newspaper and player mentions"><span class="label">📰 In the papers</span><div class="ticker-track" id="newsTrack"></div></div>
 <script>
@@ -79,14 +87,14 @@ body{padding-bottom:3.2rem}
     'Dec 9: <b>Arlington 68</b>, Putnam Valley 39',
     'Dec 7: <b>Arlington 50</b>, Suffern 28',
     'Dec 1: <b>Arlington 59</b>, Hendrick Hudson 29',
-    'Record: <b>5–1</b> · Next: Tue Dec 29 at Mahopac, Mahopac Tournament, tip-off TBD'
+    'Record: <b>5–1</b> · Next: Tue Dec 29 vs. Rye, 11:00 AM, Mahopac Holiday Tournament'
   ];
   var news=[
     '📰 lohud Dec 19: <b>Jamie Gemmel #15</b> scored 13 points vs. Our Lady of Lourdes',
     '📰 Poughkeepsie Journal: <b>Amira Richards</b> 20 points, 14 rebounds Dec 15 vs. John Jay-Cross River',
     '📰 lohud Dec 7: <b>Amira Richards</b> 16 points vs. Suffern',
     '📰 lohud Dec 1: <b>Amira Richards</b> 13 points vs. Hendrick Hudson',
-    '📰 Next up: Tue Dec 29 at Mahopac — Mahopac Tournament, tip-off TBD'
+    '📰 Next up: Tue Dec 29 vs. Rye, 11:00 AM — Mahopac Holiday Tournament'
   ];
   function fill(id,items){
     var el=document.getElementById(id); if(!el) return;
