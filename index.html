@@ -29,12 +29,11 @@ body{padding-bottom:3.2rem}
 @media(prefers-reduced-motion:reduce){.ticker-track{animation:none}}
 </style></head><body>
 <header><div class="kicker">Arlington Admirals</div><h1>Girls Varsity Basketball</h1>
-<div class="record">5–3</div><div>2026–27 season · results through Dec 29, 2026</div></header>
+<div class="record">6–3</div><div>2026–27 season · results through Dec 30, 2026</div></header>
 <div class="ticker" aria-label="Admirals Wire past results"><span class="label">Admirals Wire</span><div class="ticker-track" id="wireTrack"></div></div>
 <main>
 <section class="card"><h2>Next game</h2>
-<p><strong>Wed Dec 30, 2026 vs. Hen Hud, 11:00 AM</strong> — Mahopac Holiday Tournament consolation at Mahopac High School.<br>
-<span class="muted">Mahopac plays Rye in the championship at 3:00 PM.</span></p></section>
+<p><strong>Wed Jan 6, 2027 at John Jay (East Fishkill), 6:30 PM</strong> — League game.</p></section>
 
 <section class="card spot"><h2>Spotlight</h2>
 <p><span class="num">#15</span> <strong>Jamie Gemmel</strong></p>
@@ -51,12 +50,12 @@ body{padding-bottom:3.2rem}
 <tr><td>Tue Dec 15</td><td>at John Jay-Cross River</td><td class="w">W 52–41</td><td>Poughkeepsie Journal</td></tr>
 <tr><td>Sat Dec 19</td><td>vs. Our Lady of Lourdes</td><td class="l">L 38–53</td><td>lohud · SUNY Dutchess, Poughkeepsie</td></tr>
 <tr><td>Tue Dec 22</td><td>vs. Our Lady of Lourdes</td><td class="l">L 38–54</td><td>Recordonline · SUNY Dutchess · Jamie Gemmel 14</td></tr>
-<tr><td>Tue Dec 29</td><td>vs. Rye</td><td class="l">L — no score reported</td><td>Mahopac Holiday Tournament</td></tr>
+<tr><td>Tue Dec 29</td><td>vs. Rye</td><td class="l">L 37–50</td><td>lohud · Mahopac Holiday Tournament</td></tr>
+<tr><td>Wed Dec 30</td><td>vs. Hen Hud</td><td class="w">W 51–45</td><td>Mahopac Holiday Tournament consolation</td></tr>
 </table></section>
 
 <section class="card"><h2>Upcoming schedule</h2><table>
 <tr><th>Date</th><th>Opponent</th><th>Time</th><th>Note</th></tr>
-<tr><td>Wed Dec 30, 2026</td><td>vs. Hen Hud</td><td>11:00 AM</td><td>Mahopac Holiday Tournament consolation, Mahopac HS</td></tr>
 <tr><td>Wed Jan 6, 2027</td><td>at John Jay (East Fishkill)</td><td>6:30 PM</td><td>League game</td></tr>
 <tr><td>Fri Jan 8, 2027</td><td>at North Rockland</td><td>4:30 PM</td><td></td></tr>
 <tr><td>Sat Jan 16, 2027</td><td>vs. John Jay (East Fishkill)</td><td>11:45 AM</td><td>Unverified — tournament weekend, opponent pairing unconfirmed</td></tr>
@@ -76,13 +75,14 @@ body{padding-bottom:3.2rem}
 <tr><td>—</td><td>Chase Harris</td><td>Sr.</td><td>Number not published</td></tr>
 </table><p class="muted">Roster incomplete — no full roster published yet.</p></section>
 </main>
-<footer>Unofficial fan page — not affiliated with Arlington High School. Verify dates and tip-off times before heading out. Last updated Dec 30, 2026.
+<footer>Unofficial fan page — not affiliated with Arlington High School. Verify dates and tip-off times before heading out. Last updated Jan 2, 2027.
 <div id="visits" style="margin-top:.5rem;font-weight:700;color:var(--maroon)">👀 … visits</div></footer>
 <div class="ticker bottom-ticker" aria-label="Newspaper and player mentions"><span class="label">📰 In the papers</span><div class="ticker-track" id="newsTrack"></div></div>
 <script>
 (function(){
   var wire=[
-    'Dec 29: Rye beat Arlington — no score reported',
+    'Dec 30: <b>Arlington 51</b>, Hen Hud 45',
+    'Dec 29: Rye 50, Arlington 37',
     'Dec 22: Our Lady of Lourdes 54, Arlington 38',
     'Dec 19: Our Lady of Lourdes 53, Arlington 38',
     'Dec 15: <b>Arlington 52</b>, John Jay-Cross River 41',
@@ -90,14 +90,14 @@ body{padding-bottom:3.2rem}
     'Dec 9: <b>Arlington 68</b>, Putnam Valley 39',
     'Dec 7: <b>Arlington 50</b>, Suffern 28',
     'Dec 1: <b>Arlington 59</b>, Hendrick Hudson 29',
-    'Record: <b>5–3</b> · Next: Wed Dec 30 vs. Hen Hud, 11:00 AM, Mahopac consolation'
+    'Record: <b>6–3</b> · Next: Wed Jan 6 at John Jay (East Fishkill), 6:30 PM'
   ];
   var news=[
     '📰 Dec 22: <b>Jamie Gemmel #15</b> scored 14 points vs. Our Lady of Lourdes',
     '📰 Poughkeepsie Journal: <b>Amira Richards</b> 20 points, 14 rebounds Dec 15 vs. John Jay-Cross River',
     '📰 lohud Dec 7: <b>Amira Richards</b> 16 points vs. Suffern',
     '📰 lohud Dec 1: <b>Amira Richards</b> 13 points vs. Hendrick Hudson',
-    '📰 Next up: Wed Dec 30 vs. Hen Hud, 11:00 AM — Mahopac consolation'
+    '📰 Next up: Wed Jan 6 at John Jay (East Fishkill), 6:30 PM'
   ];
   function fill(id,items){
     var el=document.getElementById(id); if(!el) return;
